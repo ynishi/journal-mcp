@@ -1,5 +1,6 @@
 [package]
 name = "journal-mcp-rmcp"
+readme.workspace = true
 version.workspace = true
 edition.workspace = true
 authors.workspace = true

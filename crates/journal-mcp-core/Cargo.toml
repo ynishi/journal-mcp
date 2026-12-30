@@ -1,5 +1,6 @@
 [package]
 name        = "journal-mcp-core"
+readme.workspace = true
 version     = { workspace = true }
 edition     = { workspace = true }
 license     = { workspace = true }
